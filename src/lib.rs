@@ -128,6 +128,7 @@ pub mod prelude {
     pub use crate::directed::cycle_detection::*;
     pub use crate::directed::dfs::*;
     pub use crate::directed::dijkstra::*;
+    pub use crate::directed::dsssp::*;
     pub use crate::directed::edmonds_karp::*;
     pub use crate::directed::fringe::*;
     pub use crate::directed::idastar::*;

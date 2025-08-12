@@ -9,6 +9,7 @@ pub mod count_paths;
 pub mod cycle_detection;
 pub mod dfs;
 pub mod dijkstra;
+pub mod dsssp;
 pub mod edmonds_karp;
 pub mod fringe;
 pub mod idastar;

@@ -321,6 +321,24 @@ mod ex2 {
     }
 
     #[test]
+    fn dsssp_path_ok() {
+        const GOAL: (usize, usize) = (6, 3);
+        let mut counter = 0;
+        let (path, cost) = directed_sssp(
+            &(2, 3),
+            |n| {
+                counter += 1;
+                successors(n)
+            },
+            |n| n == &GOAL,
+        )
+        .expect("path not found");
+        assert_eq!(cost, 8);
+        assert!(path.iter().all(|&(nx, ny)| OPEN[ny][nx]));
+        assert_eq!(counter, 20);
+    }
+
+    #[test]
     fn bfs_path_ok() {
         const GOAL: (usize, usize) = (6, 3);
         let path = bfs(
